@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marutiventure.com/sitemap.xml

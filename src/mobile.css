@@ -1,0 +1,6 @@
+.swiper { --swiper-theme-color: #c6a46c; --swiper-navigation-size: 24px; }
+@media(max-width:640px){
+  main [class~="aspect-[16/9]"][class~="min-h-[360px]"]{aspect-ratio:auto;height:360px;width:100%}
+  main .cta-pair{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;width:100%}
+  main .cta-pair>*{flex:1 1 150px;justify-content:center;text-align:center;min-height:48px;white-space:nowrap}
+}
